@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="slider-container">
+        <!-- Progress Bar -->
+        <div class="progress-bar"></div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="control-btn pause-btn" title="Pause">⏸</button>
+            <button class="control-btn play-btn" title="Play" style="display: none;">▶</button>
+        </div>
+
+        <!-- Counter -->
+        <div class="counter"></div>
+
+        <!-- Slides -->
+        <div class="slider active">
+            <img src="images/slide_1.jpg" alt="Mountain">
+            <div class="caption">
+                <h1>Selamat Datang</h1>
+                <p>Belajar Membuat Slider dengan JavaScript</p>
+            </div>
+        </div>
+
+        <div class="slider">
+            <img src="images/slide_2.jpg" alt="Mountain">
+            <div class="caption">
+                <h1>Belajar Slider</h1>
+                <p>Dengan HTML, CSS, dan JavaScript</p>
+            </div>
+        </div>
+
+        <div class="slider">
+            <img src="images/slide_4.jpg" alt="Mountain">
+            <div class="caption">
+                <h1>Belajar DOM</h1>
+                <p>Document Object Model di JavaScript</p>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <button class="nav prev">❮</button>
+        <button class="nav next">❯</button>
+
+        <!-- Dots -->
+        <div class="dots-container"></div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
